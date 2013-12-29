@@ -7,7 +7,7 @@ RMDateSelectionViewController contains three buttons whose titles can be localiz
 }
 ```
 
-If you want to support multiple localizations you can make use of `NSLocalizedString(...).
+If you want to support multiple localizations you can make use of `NSLocalizedString(...)`.
 
 # Available localizations
 (You are welcome to extend this list)
