@@ -1,4 +1,13 @@
-RMDateSelectionViewController contains three buttons whose titles can be localized. You need to assign a delegate and the delegate must implement `localizedTitleForNowButton`, `localizedTitleForCancelButton` and `localizedTitleForSelectButton`. From these methods return your localized string (for example by using `NSLocalizedString(...)`).
+RMDateSelectionViewController contains three buttons whose titles can be localized. You can assign a localized title for every one of the three buttons in the following way:
+```
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+    [RMDateSelectionViewController setLocalizedTitleForNowButton:@"Jetzt"];
+    [RMDateSelectionViewController setLocalizedTitleForCancelButton:@"Abbrechen"];
+    [RMDateSelectionViewController setLocalizedTitleForSelectButton:@"Auswählen"];
+}
+```
+
+If you want to support multiple localizations you can make use of `NSLocalizedString(...)` instead.
 
 # Available localizations
 (You are welcome to extend this list)
