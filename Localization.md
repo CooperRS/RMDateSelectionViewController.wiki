@@ -4,33 +4,40 @@ RMDateSelectionViewController contains three buttons whose titles can be localiz
 (You are welcome to extend this list)
 
 ## English
-* Now -> 
-* Cancel -> 
-* Select -> 
+* Now -> Now
+* Cancel -> Cancel
+* Select -> Select
+
 ## German
-* Now -> 
-* Cancel -> 
-* Select -> 
+* Now -> Jetzt
+* Cancel -> Abbrechen
+* Select -> Auswählen
+
 ## Chinese (Simplified)
-* Now -> 
-* Cancel -> 
-* Select -> 
+* Now -> 当前时间
+* Cancel -> 取消
+* Select -> 选择
+
 ## Chinese (Traditional)
 * Now -> 
 * Cancel -> 
 * Select -> 
+
 ## Spanish
 * Now -> 
 * Cancel -> 
 * Select -> 
+
 ## Dutch
 * Now -> 
 * Cancel -> 
 * Select -> 
+
 ## Russian
 * Now -> 
 * Cancel -> 
 * Select -> 
+
 ## Vietnamese
 * Now -> 
 * Cancel -> 
