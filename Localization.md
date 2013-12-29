@@ -1,4 +1,4 @@
-RMDateSelectionViewController contains three buttons whose titles can be localized. You need to assign a delegate and the delegate must implement `localizedTitleForNowButton`, `localizedTitleForCancelButton` and `localizedTitleForSelectButton`. From these methods return your localized string.
+RMDateSelectionViewController contains three buttons whose titles can be localized. You need to assign a delegate and the delegate must implement `localizedTitleForNowButton`, `localizedTitleForCancelButton` and `localizedTitleForSelectButton`. From these methods return your localized string (for example by using `NSLocalizedString(...)`).
 
 # Available localizations
 (You are welcome to extend this list)
