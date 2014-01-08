@@ -44,3 +44,7 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
   * Now -> Bây Giờ
   * Cancel -> Thoát
   * Select -> Chọn
+* Swedish
+  * Now -> Nu
+  * Cancel -> Avbryt
+  * Select -> Välj
