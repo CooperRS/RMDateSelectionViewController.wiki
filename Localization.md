@@ -38,7 +38,7 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
   * Select -> Selecteer
 * Russian
   * Now -> Сейчас
-  * Cancel -> Отменить
+  * Cancel -> Отменить or Отмена
   * Select -> Выбрать
 * Vietnamese
   * Now -> Bây Giờ
@@ -52,7 +52,3 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
   * Now -> Nyní
   * Cancel -> Zrušit
   * Select -> Vybrat
-* Russian
-  * Now -> Сейчас
-  * Cancel -> Отмена
-  * Select -> Выбрать
