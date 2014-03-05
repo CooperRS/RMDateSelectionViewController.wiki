@@ -16,6 +16,10 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
   * Now -> Now
   * Cancel -> Cancel
   * Select -> Select
+* French
+  * Now -> Maintenant
+  * Cancel -> Annuler
+  * Select -> Sélectionner
 * German
   * Now -> Jetzt
   * Cancel -> Abbrechen
