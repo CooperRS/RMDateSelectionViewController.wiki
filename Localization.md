@@ -10,7 +10,7 @@ RMDateSelectionViewController contains three buttons whose titles can be localiz
 If you want to support multiple localizations you can make use of `NSLocalizedString(...)`.
 
 # Available localizations
-(You are welcome to extend this list)
+(You are welcome to extend this list. If you do please consider to also extend the list of [RMPickerViewController](https://github.com/CooperRS/RMPickerViewController/wiki/Localization))
 
 * English
   * Now -> Now
