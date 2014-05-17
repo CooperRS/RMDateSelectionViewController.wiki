@@ -60,3 +60,6 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
   * Now -> Agora
   * Cancel -> Cancelar
   * Select -> Selecionar
+* Polish
+  * Cancel -> Anuluj
+  * Select -> Wybierz
