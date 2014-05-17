@@ -61,5 +61,6 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
   * Cancel -> Cancelar
   * Select -> Selecionar
 * Polish
+  * Now -> ?? :/
   * Cancel -> Anuluj
   * Select -> Wybierz
