@@ -8,6 +8,7 @@ Using this control in your app or know anyone who does? Feel free to add the app
 * G-licious ([Website](http://apps.g-licio.us) - [App Store](https://itunes.apple.com/de/app/g-licious/id523738999?mt=8))
 * kPlant ([Website](http://pventura1976.wix.com/apps) - [AppStore](https://itunes.apple.com/us/app/kplant/id826995926?mt=8&ign-mpt=uo%3D4))
 * Marathon by ? ([App Store](https://itunes.apple.com/us/app/marathon-by/id869344591?mt=8&ign-mpt=uo%3D4))
+* My Finances ([Website](http://romilson.wordpress.com) - [App Store](https://itunes.apple.com/us/app/my-finances-*/id422694086?mt=8&uo=4))
 * My Packing list ([Website](https://www.facebook.com/mypackinglistapp) - [App Store](https://itunes.apple.com/us/app/my-packing-list/id777596704?mt=8&ign-mpt=uo%3D4))
 * Water Intake Log ([Website]() - [App Store](https://itunes.apple.com/us/app/water-intake-log/id867010648?mt=8&ign-mpt=uo%3D4))
 * OpenMensa (Only available in Germany - [Website](https://cooperrs.de/openmensa.html) - [App Store](https://itunes.apple.com/de/app/openmensa/id721122180?mt=8))
