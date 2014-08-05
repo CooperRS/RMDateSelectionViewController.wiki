@@ -64,3 +64,7 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
   * Now -> ?? :/
   * Cancel -> Anuluj
   * Select -> Wybierz
+* Danish
+  * Now -> Nu
+  * Cancel -> Annuller
+  * Select -> Vælg
