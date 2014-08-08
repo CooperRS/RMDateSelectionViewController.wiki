@@ -10,7 +10,7 @@ Using this control in your app or know anyone who does? Feel free to add the app
 * Marathon by ? ([App Store](https://itunes.apple.com/us/app/marathon-by/id869344591?mt=8&ign-mpt=uo%3D4))
 * My Finances ([Website](http://romilson.wordpress.com) - [App Store](https://itunes.apple.com/us/app/my-finances-*/id422694086?mt=8&uo=4))
 * My Packing list ([Website](https://www.facebook.com/mypackinglistapp) - [App Store](https://itunes.apple.com/us/app/my-packing-list/id777596704?mt=8&ign-mpt=uo%3D4))
-* Water Intake Log ([Website]() - [App Store](https://itunes.apple.com/us/app/water-intake-log/id867010648?mt=8&ign-mpt=uo%3D4))
+* Water Intake Log ([App Store](https://itunes.apple.com/us/app/water-intake-log/id867010648?mt=8&ign-mpt=uo%3D4))
 * OpenMensa (Only available in Germany - [Website](https://cooperrs.de/openmensa.html) - [App Store](https://itunes.apple.com/de/app/openmensa/id721122180?mt=8))
 * terminbuddy (Only available in Germany - [Website](https://terminbuddy.de) - [App Store](https://itunes.apple.com/de/app/terminbuddy/id786518143?mt=8))
 * TUMitfahrer (Currently only in their GitHub version - [GitHub](https://github.com/pkwiecien/tumitfahrer-ios))
