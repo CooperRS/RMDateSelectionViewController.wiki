@@ -3,6 +3,9 @@
 Using this control in your app or know anyone who does? Feel free to add the app to this list (preferably with App Store link).
 
 ## Apps
+
+#### Worldwide
+
 * CarMusic (In his iOS 7 version - [Website](http://carmusicapp.com) - [App Store](https://itunes.apple.com/fr/app/carmusic-lecteur-intelligent/id426917188?mt=8))
 * FlexList ([Website](http://pventura1976.wix.com/flexlist) - [App Store](https://itunes.apple.com/de/app/flexlist/id664615166?mt=8))
 * G-licious ([Website](http://apps.g-licio.us) - [App Store](https://itunes.apple.com/de/app/g-licious/id523738999?mt=8))
@@ -11,6 +14,8 @@ Using this control in your app or know anyone who does? Feel free to add the app
 * My Finances ([Website](http://romilson.wordpress.com) - [App Store](https://itunes.apple.com/us/app/my-finances-*/id422694086?mt=8&uo=4))
 * My Packing list ([Website](https://www.facebook.com/mypackinglistapp) - [App Store](https://itunes.apple.com/us/app/my-packing-list/id777596704?mt=8&ign-mpt=uo%3D4))
 * Water Intake Log ([App Store](https://itunes.apple.com/us/app/water-intake-log/id867010648?mt=8&ign-mpt=uo%3D4))
-* OpenMensa (Only available in Germany - [Website](https://cooperrs.de/openmensa.html) - [App Store](https://itunes.apple.com/de/app/openmensa/id721122180?mt=8))
-* terminbuddy (Only available in Germany - [Website](https://terminbuddy.de) - [App Store](https://itunes.apple.com/de/app/terminbuddy/id786518143?mt=8))
-* TUMitfahrer (Currently only in their GitHub version - [GitHub](https://github.com/pkwiecien/tumitfahrer-ios))
+* TUMitfahrer ([Website](http://www.tumitfahrer.de) - [App Store](https://itunes.apple.com/us/app/tumitfahrer/id556098177?mt=8))
+
+#### Germany
+* OpenMensa ([Website](https://cooperrs.de/openmensa.html) - [App Store](https://itunes.apple.com/de/app/openmensa/id721122180?mt=8))
+* terminbuddy ([Website](https://terminbuddy.de) - [App Store](https://itunes.apple.com/de/app/terminbuddy/id786518143?mt=8))
