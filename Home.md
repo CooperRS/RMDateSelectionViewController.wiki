@@ -1,5 +1,7 @@
 Welcome to the RMDateSelectionViewController wiki!
 
-# Links
-* How to localize the buttons? [Localization](https://github.com/CooperRS/RMDateSelectionViewController/wiki/Localization)
+# Tutorials
+* [How to localize the buttons?](https://github.com/CooperRS/RMDateSelectionViewController/wiki/Localization)
+
+# Further Info
 * [Apps using RMDateSelectionViewController](Apps using RMDateSelectionViewController)
