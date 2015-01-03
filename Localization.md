@@ -4,6 +4,10 @@ RMDateSelectionViewController contains three buttons whose titles can be localiz
     [RMDateSelectionViewController setLocalizedTitleForNowButton:@"Jetzt"];
     [RMDateSelectionViewController setLocalizedTitleForCancelButton:@"Abbrechen"];
     [RMDateSelectionViewController setLocalizedTitleForSelectButton:@"Auswählen"];
+    
+    //...
+    
+    return YES;
 }
 ```
 
