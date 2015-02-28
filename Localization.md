@@ -16,6 +16,26 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
 # Available localizations
 (You are welcome to extend this list. If you do please consider to also extend the list of [RMPickerViewController](https://github.com/CooperRS/RMPickerViewController/wiki/Localization))
 
+* Chinese (Simplified)
+  * Now -> 当前时间
+  * Cancel -> 取消
+  * Select -> 选择
+* Chinese (Traditional)
+  * Now -> 當前時間
+  * Cancel -> 取消
+  * Select -> 選擇
+* Czech
+  * Now -> Nyní
+  * Cancel -> Zrušit
+  * Select -> Vybrat
+* Danish
+  * Now -> Nu
+  * Cancel -> Annuller
+  * Select -> Vælg
+* Dutch
+  * Now -> Nu
+  * Cancel -> Annuleer
+  * Select -> Selecteer
 * English
   * Now -> Now
   * Cancel -> Cancel
@@ -28,51 +48,31 @@ If you want to support multiple localizations you can make use of `NSLocalizedSt
   * Now -> Jetzt
   * Cancel -> Abbrechen
   * Select -> Auswählen
-* Chinese (Simplified)
-  * Now -> 当前时间
-  * Cancel -> 取消
-  * Select -> 选择
-* Chinese (Traditional)
-  * Now -> 當前時間
-  * Cancel -> 取消
-  * Select -> 選擇
-* Spanish
-  * Now -> Ahora
-  * Cancel -> Cancelar
-  * Select -> Seleccionar
-* Dutch
-  * Now -> Nu
-  * Cancel -> Annuleer
-  * Select -> Selecteer
-* Russian
-  * Now -> Сейчас
-  * Cancel -> Отменить or Отмена
-  * Select -> Выбрать
-* Vietnamese
-  * Now -> Bây Giờ
-  * Cancel -> Thoát
-  * Select -> Chọn
-* Swedish
-  * Now -> Nu
-  * Cancel -> Avbryt
-  * Select -> Välj
-* Czech
-  * Now -> Nyní
-  * Cancel -> Zrušit
-  * Select -> Vybrat
-* Portuguese
-  * Now -> Agora
-  * Cancel -> Cancelar
-  * Select -> Selecionar
-* Polish
-  * Now -> ?? :/
-  * Cancel -> Anuluj
-  * Select -> Wybierz
-* Danish
-  * Now -> Nu
-  * Cancel -> Annuller
-  * Select -> Vælg
 * Greek
   * Now -> Τώρα
   * Cancel -> Άκυρο
   * Select -> Επιλογή
+* Polish
+  * Now -> ?? :/
+  * Cancel -> Anuluj
+  * Select -> Wybierz
+* Portuguese
+  * Now -> Agora
+  * Cancel -> Cancelar
+  * Select -> Selecionar
+* Russian
+  * Now -> Сейчас
+  * Cancel -> Отменить or Отмена
+  * Select -> Выбрать
+* Spanish
+  * Now -> Ahora
+  * Cancel -> Cancelar
+  * Select -> Seleccionar
+* Swedish
+  * Now -> Nu
+  * Cancel -> Avbryt
+  * Select -> Välj
+* Vietnamese
+  * Now -> Bây Giờ
+  * Cancel -> Thoát
+  * Select -> Chọn
