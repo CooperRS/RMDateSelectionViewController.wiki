@@ -17,6 +17,7 @@ Using this control in your app or know anyone who does? Feel free to add the app
 * Stork Brings ([Website](http://www.pillcontrol.com.mx) - [App Store](https://itunes.apple.com/us/app/stork-brings/id862880259?mt=8&ign-mpt=uo%3D4))
 * TUMitfahrer ([Website](http://www.tumitfahrer.de) - [App Store](https://itunes.apple.com/us/app/tumitfahrer/id556098177?mt=8))
 * Water Intake Log ([App Store](https://itunes.apple.com/us/app/water-intake-log/id867010648?mt=8&ign-mpt=uo%3D4))
+* Simple Minutes ([Website](http://simpleminutes.k-sis.eu) - [App Store](https://itunes.apple.com/us/app/simpleminutes/id873922066))
 
 #### Germany
 * OpenMensa ([Website](https://cooperrs.de/openmensa.html) - [App Store](https://itunes.apple.com/de/app/openmensa/id721122180?mt=8))
