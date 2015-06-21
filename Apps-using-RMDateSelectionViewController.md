@@ -26,8 +26,8 @@ Using this control in your app or know anyone who does? Feel free to add the app
 * Water Intake Log ([App Store](https://itunes.apple.com/us/app/water-intake-log/id867010648?mt=8&ign-mpt=uo%3D4))
 
 #### Germany
-* OpenMensa ([Website](https://cooperrs.de/openmensa.html) - [App Store](https://itunes.apple.com/de/app/openmensa/id721122180?mt=8))
-* terminbuddy ([Website](https://terminbuddy.de) - [App Store](https://itunes.apple.com/de/app/terminbuddy/id786518143?mt=8))
+* OpenMensa ([App Store](https://itunes.apple.com/de/app/openmensa/id721122180?mt=8))
+* terminbuddy ([App Store](https://itunes.apple.com/de/app/terminbuddy/id786518143?mt=8))
 
 ## GitHub
 
