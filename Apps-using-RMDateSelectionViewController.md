@@ -2,7 +2,7 @@
 
 Using this control in your app or know anyone who does? Feel free to add the app to this list (preferably with App Store link).
 
-## Apps
+## App Store
 
 #### Worldwide
 
