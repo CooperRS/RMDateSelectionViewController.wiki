@@ -24,3 +24,9 @@ Using this control in your app or know anyone who does? Feel free to add the app
 * terminbuddy ([Website](https://terminbuddy.de) - [App Store](https://itunes.apple.com/de/app/terminbuddy/id786518143?mt=8))
 
 ## GitHub
+
+* MusicFav ([GitHub Repo](https://github.com/kumabook/MusicFav))
+* PackPlanner ([GitHub Repo](https://github.com/eacortez2/PackPlanner))
+* She Connects iOS ([GitHub Repo](https://github.com/fuxlud/sheCodesConnect_iOS))
+* TesSoMe ([GitHub Repo](https://github.com/mzyy94/TesSoMe))
+
