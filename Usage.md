@@ -105,11 +105,47 @@ There are some advanced options you might want to set before presenting RMDateSe
 
 ### Date Picker
 
+RMDateSelectionViewController has a property called UIDatePicker. With this property you have total control over the UIDatePicker that is shown on the screen. For example, if you want to select date and time with a 5 minute interval and the current date and time preselected, this might look as follows:
 
+#### Objective-C
+```objc
+- (IBAction)openDateSelectionController:(id)sender {
+    // Code as shown above
+    ...
+    
+    RMDateSelectionViewController *dateSelectionController = [RMDateSelectionViewController actionControllerWithStyle:RMActionControllerStyleWhite title:@"Test" message:@"This is a test message.\nPlease choose a date and press 'Select' or 'Cancel'." selectAction:selectAction andCancelAction:cancelAction];
+    
+    //You can access the actual UIDatePicker via the datePicker property
+    dateSelectionController.datePicker.datePickerMode = UIDatePickerModeDateAndTime;
+    dateSelectionController.datePicker.minuteInterval = 5;
+    dateSelectionController.datePicker.date = [NSDate dateWithTimeIntervalSinceReferenceDate:0];
+
+    //Now just present the date selection controller using the standard iOS presentation method
+    [self presentViewController:dateSelectionController animated:YES completion:nil];
+}
+```
+
+#### Swift
+```swift
+func openDateSelectionViewController() {
+    // Code as shown above
+    ...
+
+    let actionController = RMDateSelectionViewController(style: .white, title: "Test", message: "This is a test message.\nPlease choose a date and press 'Select' or 'Cancel'.", select: selectAction, andCancel: cancelAction)!;
+    
+    //You can access the actual UIDatePicker via the datePicker property
+    actionController.datePicker.datePickerMode = .dateAndTime;
+    actionController.datePicker.minuteInterval = 5;
+    actionController.datePicker.date = Date(timeIntervalSinceReferenceDate: 0);
+
+    //Now just present the date selection controller using the standard iOS presentation method
+    present(actionController, animated: true, completion: nil)
+}
+```
 
 ### Others
 
-There are some some more options inherited from [RMActionController](https://github.com/CooperRS/RMActionController). These options are described in [How to user RMActionController](https://github.com/CooperRS/RMActionController/wiki/Usage#advanced-options) (links to the wiki of RMActionController).
+There are some some more options inherited from [RMActionController](https://github.com/CooperRS/RMActionController). These options are described in [How to use RMActionController](https://github.com/CooperRS/RMActionController/wiki/Usage#advanced-options) (links to the wiki of RMActionController).
 
 ## Final Note
 
