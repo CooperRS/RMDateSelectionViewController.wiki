@@ -143,6 +143,52 @@ func openDateSelectionViewController() {
 }
 ```
 
+## Additional Actions
+
+You can add an arbitrary number of custom buttons to a RMDateSelectionViewController. Each button has it's own block that is executed when tapping the button. See the following example on how to add buttons.
+
+#### Objective-C
+```objc
+- (IBAction)openDateSelectionController:(id)sender {
+    // Code as shown above
+    ...
+    
+    RMDateSelectionViewController *dateSelectionController = [RMDateSelectionViewController actionControllerWithStyle:RMActionControllerStyleWhite title:@"Test" message:@"This is a test message.\nPlease choose a date and press 'Select' or 'Cancel'." selectAction:selectAction andCancelAction:cancelAction];
+
+    // Add your additional action
+    RMAction<UIDatePicker *> *nowAction = [RMAction<UIDatePicker *> actionWithTitle:@"Now" style:RMActionStyleAdditional andHandler:^(RMActionController<UIDatePicker *> * _Nonnull controller) {
+        controller.contentView.date = [NSDate date];
+    }];
+    nowAction.dismissesActionController = NO;
+    
+    [dateSelectionController addAction:nowAction];
+
+    //Now just present the date selection controller using the standard iOS presentation method
+    [self presentViewController:dateSelectionController animated:YES completion:nil];
+}
+```
+
+#### Swift
+```swift
+func openDateSelectionViewController() {
+    // Code as shown above
+    ...
+
+    let actionController = RMDateSelectionViewController(style: .white, title: "Test", message: "This is a test message.\nPlease choose a date and press 'Select' or 'Cancel'.", select: selectAction, andCancel: cancelAction)!;
+
+    // Add your additional action
+let nowAction = RMAction<UIDatePicker>(title: "Now", style: .additional) { controller -> Void in
+        controller.contentView.date = Date();
+    }
+    nowAction!.dismissesActionController = false;
+        
+    actionController.addAction(nowAction!);
+
+    //Now just present the date selection controller using the standard iOS presentation method
+    present(actionController, animated: true, completion: nil)
+}
+```
+
 ### Others
 
 There are some some more options inherited from [RMActionController](https://github.com/CooperRS/RMActionController). These options are described in [How to use RMActionController](https://github.com/CooperRS/RMActionController/wiki/Usage#advanced-options) (links to the wiki of RMActionController).
