@@ -105,7 +105,7 @@ There are some advanced options you might want to set before presenting RMDateSe
 
 ### Date Picker
 
-RMDateSelectionViewController has a property called UIDatePicker. With this property you have total control over the UIDatePicker that is shown on the screen. For example, if you want to select date and time with a 5 minute interval and the current date and time preselected, this might look as follows:
+RMDateSelectionViewController has a property called datePicker. With this property you have total control over the UIDatePicker that is shown on the screen. For example, if you want to select date and time with a 5 minute interval and the current date and time preselected, this might look as follows:
 
 #### Objective-C
 ```objc
