@@ -109,7 +109,7 @@ There are some advanced options you might want to set before presenting RMDateSe
 
 ### Others
 
-There are some some more options inherited from [RMActionController](https://github.com/CooperRS/RMActionController). These options are described in (How to user RMActionController)[https://github.com/CooperRS/RMActionController/wiki/Usage] (links to the wiki of RMActionController).
+There are some some more options inherited from [RMActionController](https://github.com/CooperRS/RMActionController). These options are described in [How to user RMActionController](https://github.com/CooperRS/RMActionController/wiki/Usage#advanced-options) (links to the wiki of RMActionController).
 
 ## Final Note
 
