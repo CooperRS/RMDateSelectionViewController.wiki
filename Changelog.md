@@ -1,5 +1,5 @@
 ### Version 2.1.0 (to be release)
-* Swift 3 compatible
+* Swift 3 compatible (required an API change, see [Migration](https://github.com/CooperRS/RMDateSelectionViewController/wiki/Migration) for more information on that)
 * Updated to RMActionController 1.1.0
 
 ### Version 2.0.3
