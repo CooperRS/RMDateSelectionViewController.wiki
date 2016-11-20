@@ -5,7 +5,7 @@ The first thing you need to do is importing RMDateSelectionViewController in you
 
 #### Objective-C
 ```objc
-#import "RMDateSelectionViewController.h"
+#import <RMDateSelectionViewController/RMDateSelectionViewController.h>
 ```
 
 #### Swift
