@@ -1,5 +1,8 @@
 This page will describe how to migrate from your current version of RMDateSelectionViewController to the latest version of RMDateSelectionViewController.
 
+## Version 2.3.0
+No migration required
+
 ## Version 2.2.1
 No migration required
 
