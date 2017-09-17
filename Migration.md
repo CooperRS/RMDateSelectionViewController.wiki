@@ -1,5 +1,9 @@
 This page will describe how to migrate from your current version of RMDateSelectionViewController to the latest version of RMDateSelectionViewController.
 
+## Version 2.3.1
+
+This update disabled the blur effects for the background by default. If you want this blur effect to be enabled you need to set `disableBlurEffectsForBackground` to `false`.
+
 ## Version 2.3.0
 No migration required
 
