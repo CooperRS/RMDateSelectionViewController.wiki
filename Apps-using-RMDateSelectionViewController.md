@@ -13,6 +13,7 @@ Using this control in your app or know anyone who does? Feel free to add the app
 * Dev Controls ([App Store](https://itunes.apple.com/us/app/dev-controls/id764484829?mt=8&ign-mpt=uo%3D4))
 * FlexList ([App Store](https://itunes.apple.com/de/app/flexlist/id664615166?mt=8))
 * G-licious ([App Store](https://itunes.apple.com/de/app/g-licious/id523738999?mt=8))
+* Goaliath ([App Store](https://itunes.apple.com/us/app/goaliath/id1273334262?mt=8))
 * kPlant ([AppStore](https://itunes.apple.com/us/app/kplant/id826995926?mt=8&ign-mpt=uo%3D4))
 * Marathon by ? ([App Store](https://itunes.apple.com/us/app/marathon-by/id869344591?mt=8&ign-mpt=uo%3D4))
 * My Finances ([App Store](https://itunes.apple.com/us/app/my-finances-*/id422694086?mt=8&uo=4))
