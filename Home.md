@@ -7,4 +7,4 @@ RMDateSelectionViewController is an iOS control for selecting a date using UIDat
 * [How to migrate to the most current version of RMDateSelectionViewController](https://github.com/CooperRS/RMDateSelectionViewController/wiki/Migration)
 
 ## Further Info
-* [Apps using RMDateSelectionViewController](Apps using RMDateSelectionViewController)
+* [Apps using RMDateSelectionViewController](https://github.com/CooperRS/RMDateSelectionViewController/wiki/Apps-using-RMDateSelectionViewController)
